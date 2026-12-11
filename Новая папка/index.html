@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зерно — кофейня и обжарка</title>
+  <meta name="description" content="Кофейня «Зерно»: свежая обжарка, авторские напитки и домашняя выпечка.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Зерно<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Сменить тему">🌙</button>
+        <button class="icon-btn burger" id="burger" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Обжариваем сами с 2019 года</p>
+          <h1>Кофе, ради которого<br>стоит проснуться</h1>
+          <p class="lead">Зерно из Эфиопии, Колумбии и Бразилии, обжаренное на этой неделе. Авторские напитки, выпечка из своей пекарни и тихое место, где можно поработать.</p>
+          <div class="hero__buttons">
+            <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+            <a href="#contacts" class="btn btn--ghost">Забронировать стол</a>
+          </div>
+          <ul class="stats">
+            <li><strong data-count="12">0</strong><span>сортов зерна</span></li>
+            <li><strong data-count="4800">0</strong><span>чашек в месяц</span></li>
+            <li><strong data-count="4.9" data-decimals="1">0</strong><span>рейтинг гостей</span></li>
+          </ul>
+        </div>
+        <div class="hero__art reveal" aria-hidden="true">
+          <div class="cup">
+            <div class="steam"><span></span><span></span><span></span></div>
+            <div class="cup__body"><div class="cup__coffee"></div></div>
+            <div class="cup__handle"></div>
+            <div class="cup__plate"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">Почему к нам возвращаются</h2>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__icon">🔥</div>
+            <h3>Своя обжарка</h3>
+            <p>Обжариваем небольшими партиями каждую неделю: в чашке нет зерна старше 14 дней.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">🥐</div>
+            <h3>Своя пекарня</h3>
+            <p>Круассаны, синнабоны и чизкейки печём каждое утро в 6:00, без полуфабрикатов.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">💻</div>
+            <h3>Место для работы</h3>
+            <p>Быстрый Wi-Fi, розетки у каждого стола и тихий зал на втором этаже.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">🌱</div>
+            <h3>Альтернативное молоко</h3>
+            <p>Овсяное, миндальное, кокосовое и банановое — без доплаты.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="menu">
+      <div class="container">
+        <h2 class="section__title reveal">Меню</h2>
+        <div class="tabs reveal" role="tablist">
+          <button class="tab is-active" data-filter="all">Всё</button>
+          <button class="tab" data-filter="coffee">Кофе</button>
+          <button class="tab" data-filter="signature">Авторское</button>
+          <button class="tab" data-filter="food">Еда</button>
+        </div>
+        <div class="menu" id="menuList"></div>
+        <div class="cart" id="cart" hidden>
+          <span>В заказе: <strong id="cartCount">0</strong> поз. на <strong id="cartSum">0</strong> ₽</span>
+          <button class="btn btn--primary btn--small" id="cartOrder">Оформить</button>
+          <button class="btn btn--ghost btn--small" id="cartClear">Очистить</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section__title reveal">Что говорят гости</h2>
+        <div class="slider reveal">
+          <div class="slider__track" id="sliderTrack">
+            <blockquote class="review">
+              <p>«Лучший флэт уайт в районе. Хожу каждое утро перед работой — бариста уже знают мой заказ.»</p>
+              <cite>Анна, постоянный гость</cite>
+            </blockquote>
+            <blockquote class="review">
+              <p>«Пришёл поработать на час, просидел до вечера. Тихо, уютно, а раф с лавандой — отдельная любовь.»</p>
+              <cite>Дмитрий, фрилансер</cite>
+            </blockquote>
+            <blockquote class="review">
+              <p>«Купила домой пачку эфиопии — теперь варю в турке только её. Спасибо за подробную консультацию!»</p>
+              <cite>Марина, любитель кофе</cite>
+            </blockquote>
+          </div>
+          <div class="slider__controls">
+            <button class="icon-btn" id="prev" aria-label="Назад">←</button>
+            <div class="dots" id="dots"></div>
+            <button class="icon-btn" id="next" aria-label="Вперёд">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info reveal">
+          <h2 class="section__title section__title--left">Приходите в гости</h2>
+          <ul class="info-list">
+            <li><span>📍</span> ул. Кофейная, 12</li>
+            <li><span>🕗</span> Пн–Пт 8:00–22:00, Сб–Вс 9:00–23:00</li>
+            <li><span>📞</span> <a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <li><span>✉️</span> <a href="mailto:hello@zerno.example">hello@zerno.example</a></li>
+          </ul>
+          <p class="open-status" id="openStatus"></p>
+        </div>
+        <form class="form reveal" id="bookingForm" novalidate>
+          <h3>Бронь столика</h3>
+          <label>Имя
+            <input type="text" name="name" required minlength="2" placeholder="Как к вам обращаться">
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__">
+          </label>
+          <div class="form__row">
+            <label>Дата
+              <input type="date" name="date" required>
+            </label>
+            <label>Время
+              <input type="time" name="time" required min="08:00" max="22:00">
+            </label>
+          </div>
+          <label>Гостей
+            <select name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">Забронировать</button>
+          <p class="form__msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">Зерно<span>.</span></a>
+      <p>© <span id="year"></span> Кофейня «Зерно». Сделано с любовью к кофе.</p>
+      <a href="#top" class="to-top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
